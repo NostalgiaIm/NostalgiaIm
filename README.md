@@ -1,4 +1,4 @@
-8<p align="center">
+<p align="center">
   <img src="back6.png" width="1000" alt="NonCardio Profile" />
 </p>
 
