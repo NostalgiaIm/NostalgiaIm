@@ -10,7 +10,7 @@
 <p align="center">
 
   <img src="https://github-readme-stats-seven-theta-87.vercel.app/api?username=NostalgiaIm&hide_border=true&border_radius=21&show_icons=true&rank_icon=default&v=21&bg_color=135,0d0f1a,1a0b2e&title_color=e0defa&text_color=c9c7e6&icon_color=9b87f5&ring_color=a87ff5" height="200" style="border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin: 1%;" />
-  <img src="https://github-readme-stats-seven-theta-87.vercel.app/api/top-langs/?username=NostalgiaIm&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=10&hide=javascript,html,php,css,makefile,scss&v=16" height="200" style="border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin: 1%;" />
+  <img src="https://github-readme-stats-seven-theta-87.vercel.app/api/top-langs/?username=NostalgiaIm&layout=compact&hide_border=true&border_radius=20&langs_count=10&hide=javascript,html,php,css,makefile,scss&v=16&bg_color=135,0d0f1a,1a0b2e&title_color=e0defa&text_color=c9c7e6" height="200" style="border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin: 1%;" />
   
 </p>
 
